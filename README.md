@@ -20,7 +20,14 @@
 src/
 ├── api/              # API 接口
 │   ├── acl/         # 权限管理接口
+│   │   ├── menu/     # 菜单管理接口
+│   │   ├── role/     # 角色管理接口
+│   │   └── user/     # 用户管理接口
 │   ├── product/     # 商品管理接口
+│   │   ├── attr/     # 属性管理接口
+│   │   ├── sku/      # SKU 管理接口
+│   │   ├── spu/      # SPU 管理接口
+│   │   └── trademark/ # 品牌管理接口
 │   └── user/        # 用户接口
 ├── assets/          # 静态资源
 │   ├── icons/       # 图标资源
@@ -43,9 +50,24 @@ src/
 ├── store/           # 状态管理
 │   ├── modules/     # 模块化状态
 │   │   ├── types/   # 类型定义
-│   │   ├── category.ts
-│   │   └── setting.ts
+│   │   ├── category.ts  # 分类状态
+│   │   └── setting.ts   # 布局设置状态
 │   └── index.ts     # 状态导出
+├── views/           # 页面组件
+│   ├── acl/         # 权限管理页面
+│   │   ├── user/     # 用户管理
+│   │   ├── role/     # 角色管理
+│   │   └── permission/ # 菜单管理
+│   ├── home/        # 首页
+│   ├── product/     # 商品管理页面
+│   │   ├── attr/     # 属性管理
+│   │   ├── sku/      # SKU 管理
+│   │   ├── spu/      # SPU 管理
+│   │   └── trademark/ # 品牌管理
+│   ├── screen/      # 数据大屏
+│   │   └── components/  # 数据大屏组件
+│   │       └── map/     # 地图组件
+│   └── login/       # 登录页面
 ├── App.vue          # 根组件
 ├── main.ts          # 入口文件
 ├── permisstion.ts   # 权限控制
@@ -57,6 +79,7 @@ src/
 - **用户认证**：登录、退出登录
 - **权限管理**：用户管理、角色管理、菜单管理
 - **商品管理**：品牌管理、SPU 管理、SKU 管理、属性管理
+- **数据大屏**：数据可视化展示、地图展示
 - **布局功能**：
   - 侧边栏菜单（支持折叠）
   - 顶部导航栏
@@ -152,6 +175,8 @@ VITE_SERVE = 'http://127.0.0.1:4523/m1/8119668-7876785-default'
 3. **API 接口**：API 接口定义在 `src/api/` 中，使用 Axios 进行 HTTP 请求
 4. **组件开发**：公共组件放在 `src/components/` 中，页面组件放在 `src/views/` 中
 5. **样式规范**：使用 Sass 进行样式编写，支持模块化和变量定义
+6. **数据大屏**：数据大屏相关组件放在 `src/views/screen/components/` 中
+7. **地图组件**：地图相关数据放在 `src/views/screen/components/map/` 中
 
 ## 浏览器支持
 
